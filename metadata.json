@@ -1,0 +1,8 @@
+{
+  "name": "Demo Project — Architectural Editorial",
+  "description": "A quiet luxury editorial landing experience showcasing Demo Project with refined serif typography, architectural photography, and restrained GSAP motion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
